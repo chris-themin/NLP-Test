@@ -1,4 +1,5 @@
-# Emotion Detection Web Application
+# Repository for final project
+Final Project: Emotion Detection Web Application
 
 ## Overview
 This project is a Emotion Detection application built using **Python** and **Flask**. It allows users to input a text statement and identifies the dominant emotion along with a detailed score for each emotion category. The project leverages the **Hugging Face Transformer models** to analyze English text for the following emotions: 
